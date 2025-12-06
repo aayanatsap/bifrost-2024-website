@@ -152,7 +152,7 @@ bifrost-2024-website/
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/[your-username]/bifrost-2024-website.git
+   git clone https://github.com/aayanatsap/bifrost-2024-website.git
    cd bifrost-2024-website
    ```
 
@@ -205,7 +205,7 @@ bifrost-2024-website/
     <td align="center">
       <strong>Aayan Bothra</strong><br>
       <em>Lead Developer & Designer</em><br>
-      <a href="https://github.com/aayanbothra">GitHub</a>
+      <a href="https://github.com/aayanatsap">GitHub</a>
     </td>
     <td align="center">
       <strong>Chris D'Souza</strong><br>
