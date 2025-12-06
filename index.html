@@ -1,0 +1,2066 @@
+
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.1/jquery.min.js"></script>
+    <link href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/css/bootstrap.min.css" rel="stylesheet"/>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="shortcut icon" type="image/jpg" href="logo.webp"/>
+    <title>Home | Bifrost 2024</title>
+    <link rel="stylesheet" href="styles1.css">
+    <link rel="stylesheet" href="styleshome.css">
+    <link rel="stylesheet" href="https://dl.dropbox.com/s/w9ywuzlvqvv7kln/codepen-template.scss">
+
+    <style>
+
+    html, body{
+        max-width: 100%;
+        overflow-x: hidden;
+        background-color: transparent;
+    }
+        a{color: #000;}
+    .content1{
+        align-content: center;
+        max-width: 90%;
+        width: 100%; text-align: center;
+    }
+        .noise{
+            font-family: 'JostLight'; font-size: 80px; color: white; text-align: center;padding-left: 10px;padding-right: 10px;
+        }
+        .eventsbig{
+            font-family: 'JostLight'; font-size: 6vw; color: red;letter-spacing: 10; padding-top: 40px;
+        }
+        
+        .column {
+    width: 100%;
+    float: left;
+    padding: 0px;
+    height: auto;
+        }
+        .column2 {
+    width: 100%;
+    float: center;
+    align-content: center;
+    padding: 0px;
+    height: auto;
+        }
+        .row:after {
+    content: "";
+    display: table;
+    clear: both;
+    }
+        .content{
+        align-content: center;
+        width: 100%;
+            height: 80%;
+            background-color: rgba(21,21,21,0.8);
+            background-size: cover;
+    }
+        .split{
+            width:100%;
+        }
+    main{
+        width: 100%;
+        height:950px;
+        background-repeat: no-repeat;
+        background-size: cover;
+        opacity: 0.8;
+        padding: 1% 0;
+        position: relative;
+        background: rgba(21,21,21,0.8);
+        box-shadow: 0px -10px 60px rgba(0,0,0,0.25);
+    }
+        #container1{
+            margin-top: 12%;
+            padding-top: 30px;
+        }
+
+    footer p{
+        font-size: .8rem;
+        font-weight: bold;
+        color: #ccc;
+    }
+    footer a{color: #ccc;}
+    /* --- Important Pen Styles --- */
+
+    .zoom{
+        overflow: hidden;
+        padding-bottom: 55%;
+    }
+    .zoom img{
+        position: fixed;
+        /*top: 15%;*/
+        left: 50%;
+        max-width: 200%;
+        width: 100%;
+        transform: translateX(-50%);
+        overflow: hidden;
+    }
+    @media (max-width: 667px) {
+        .zoom{
+            overflow: hidden;
+            padding-bottom: 50%;
+        }
+
+    }
+        .multicolortext {
+            background-image: linear-gradient(to right, red,white);
+            -webkit-background-clip: text;
+            -moz-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        .duotick{
+            width:80%;margin-top: 20%;opacity: 0.8;
+        }
+        .eventick{
+            width:80%;margin-top: 30%;transform: rotate(10deg);padding-bottom: 0px;opacity: 0.8;
+        }
+        .gametick{
+            width:80%;margin-top: -10%;transform: rotate(-10deg);margin-left: 100px;opacity: 0.8;
+        }
+        #idontlikeyou{
+                font-size: 10vw;
+            }
+        .vl {
+    border-left: 1px solid red;
+    height: 450px;
+    position: absolute;
+    left: 50%;
+    margin-left: -3px;
+    top: 8%;
+    }
+        .button {
+    background-color: white;
+    color: black;
+    border: 2px solid red; /* Green *//* Green */
+            height: 100px;
+            width: 100px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    -webkit-transition-duration: 0.4s; /* Safari */
+    transition-duration: 0.4s;
+            position: relative;
+            border-radius: 100%;
+            margin: 60px;
+    }
+        .button1{
+            background-color: white;
+            color: red;
+            border-width: 2px;
+            border-color: red;
+            height: 80px;
+            width: 80px;
+        }
+        .button2{
+            background-color: rgba(0,0,0,0);
+            border-color: white;
+            border-width: 2px;
+            color:white;
+            height: 60px;
+            width: 200px;
+            border-radius: 10px;
+            margin-top: 40px;
+
+            margin-left: 60px;
+        }
+        .button3{
+            background-color: black;
+            color: red;
+            border-width: 2px;
+            border-color: white;
+            height: 80px;
+            width: 80px;
+            margin-left: 30px;
+            margin-top: 20px;
+        }
+        .buttonins{
+            padding-left: 85px;
+        }
+        .buttonevent{
+            margin-top: 0%;
+        }
+    .button1:hover {
+    transform: scale(1.2);
+    }
+        .button2:hover {
+    background-color: white;
+            color: red;
+            border-color: 2px solid white;
+    }
+        #overlay {
+        position: fixed;
+        top: 0;
+        left: 0;
+        z-index: 10000;
+        height: 100%;
+        width: 100%;
+        background: black;
+        opacity: 0.6;
+        display: none;
+            align-content: center;
+    }
+    #video{
+    display: none;
+    position: fixed;
+        top: 20%;
+        left: 24%;
+    z-index: 20000;
+    }
+
+        iframe{
+            width: 52vw;
+            height: 30vw;
+        }
+        @media (max-width: 1200px) {
+    .navbar-header {
+        font-family: 'JostBold';
+        float: none;
+    }
+    .navbar-left,.navbar-right {
+        float: none !important;
+        font-family: 'JostBold';
+    }
+    .navbar-toggle {
+        display: block;
+    }
+    .navbar-collapse {
+        border-top: 1px solid transparent;
+        box-shadow: inset 0 1px 0 rgba(255,255,255,0.1);
+        font-family: 'JostBold';
+    }
+    .navbar-fixed-top {
+        top: 0;
+        border-width: 0 0 1px;
+        font-family: 'JostBold';
+    }
+    .navbar-collapse.collapse {
+        display: none!important;
+        font-family: 'JostBold';
+    }
+    .navbar-nav {
+        float: none!important;
+        margin-top: 7.5px;
+        font-family: 'JostBold';
+    }
+    .navbar-nav>li {
+        float: none;
+        font-family: 'JostBold';
+    }
+    .navbar-nav>li>a {
+        padding-top: 10px;
+        padding-bottom: 10px;
+        font-family: 'JostBold';
+    }
+    .collapse.in{
+        display:block !important;
+    }
+    .zoom{
+            padding-bottom: 50%;
+        }
+
+
+    }
+        .content3{
+            padding: 150px;
+        }
+        .social{
+            margin-left: 30px;
+        }
+    #youretard{
+            padding-top: 50px;
+        }
+
+    .social{
+            margin-left: 30px;
+        }
+    #idontlikeyou{
+            font-size: 100px;
+        }
+    #idontwant{
+            margin-left: 0px;
+        }
+        #idontw{
+            margin-left: 30px;
+        }
+    #sklogo{
+        width: 350px;
+    }
+    .trail{
+        font-size: 40px;
+    }
+        @media(max-width: 3000px){
+        .square1{
+                margin-left: 11vw;
+            }
+    }
+    @media(max-width: 2500px){
+        .square1{
+                margin-left: 9vw;
+            }
+    }
+    @media(max-width: 2000px){
+        .square1{
+                margin-left: 15%;
+            }
+    }
+    @media (max-width: 1700px){
+            /*#video{
+            left: 23%;
+            }*/
+            iframe{
+
+            }
+            .square1{
+                margin-left: 8%;
+            }
+            .square1 h1{
+            font-family: 'JostLight'; 
+            font-size: 85px; 
+            color: white; 
+            text-align: center; 
+            /*margin-top: 10%;*/
+            }
+            .square1 p{
+            font-family: 'JostLight'; 
+            font-size: 35px; 
+            color: red;
+            text-align: center; 
+            letter-spacing: 10px;
+            }
+
+            .square2 h1{
+            font-family: 'JostLight'; 
+            font-size: 85px; 
+            color: white; 
+            text-align: center; 
+            /*margin-top: 10%;*/
+            }
+            .square2 p{
+            font-family: 'JostLight'; 
+            font-size: 35px; 
+            color: red;
+            text-align: center; 
+            letter-spacing: 10px;
+            }
+        }
+        @media(max-width: 1510px){
+            .column2 {
+        width: 30%;
+            }
+        }
+
+        @media (max-width: 1500px){
+            /*#video{
+            left: 23%;
+            }*/
+            iframe{
+
+            }
+            .square1{
+                margin-left: 8%;
+            }
+            .square1 h1{
+            font-family: 'JostLight'; 
+            font-size: 85px; 
+            color: white; 
+            text-align: center; 
+            /*margin-top: 10%;*/
+            }
+            .square1 p{
+            font-family: 'JostLight'; 
+            font-size: 35px; 
+            color: red;
+            text-align: center; 
+            letter-spacing: 10px;
+            }
+
+            .square2 h1{
+            font-family: 'JostLight'; 
+            font-size: 85px; 
+            color: white; 
+            text-align: center; 
+            /*margin-top: 10%;*/
+            }
+            .square2 p{
+            font-family: 'JostLight'; 
+            font-size: 35px; 
+            color: red;
+            text-align: center; 
+            letter-spacing: 10px;
+            }
+        }
+
+    @media (max-width: 1400px){
+        main{
+            height: 960px;
+        }
+        .square{
+            height: 220px;
+            width: 220px;
+        }
+        .square1 h1{
+            font-family: 'JostLight'; 
+            font-size: 85px; 
+            color: white; 
+            text-align: center; 
+            /*margin-top: 10%;*/
+            }
+            .square1 p{
+            font-family: 'JostLight'; 
+            font-size: 35px; 
+            color: red;
+            text-align: center; 
+            letter-spacing: 10px;
+            }
+
+            .square2 h1{
+            font-family: 'JostLight'; 
+            font-size: 85px; 
+            color: white; 
+            text-align: center; 
+            /*margin-top: 10%;*/
+            }
+            .square2 p{
+            font-family: 'JostLight'; 
+            font-size: 35px; 
+            color: red;
+            text-align: center; 
+            letter-spacing: 10px;
+            }
+
+        /*#video{
+                left:20%;
+            }*/
+            iframe{
+
+            }
+        .column2{
+                width: 46%;
+            }
+            #logonoone{
+                display: none;
+            }
+            #idontw{
+                margin-left: 0px;
+            }
+        }
+
+        @media(max-width: 1300px){
+
+            .split{
+                width: 55%;
+                margin: 0;
+            }
+            main{
+                height: 1210px;
+            }
+            #container1{
+                margin-top: 100px;
+            }
+            /*#video{
+                left: 18%;
+            }*/
+            iframe{
+
+            }
+
+            .square2{
+                margin: 0;
+            }
+            .square1 h1{
+            font-family: 'JostLight'; 
+            font-size: 85px; 
+            color: white; 
+            text-align: center; 
+            /*margin-top: 10%;*/
+            }
+            .square1 p{
+            font-family: 'JostLight'; 
+            font-size: 35px; 
+            color: red;
+            text-align: center; 
+            letter-spacing: 10px;
+            }
+
+            .square2 h1{
+            font-family: 'JostLight'; 
+            font-size: 85px; 
+            color: white; 
+            text-align: center; 
+            /*margin-top: 10%;*/
+            }
+            .square2 p{
+            font-family: 'JostLight'; 
+            font-size: 35px; 
+            color: red;
+            text-align: center; 
+            letter-spacing: 10px;
+            }
+            .square{
+            margin: 100px;
+            margin-top: 0px;
+            margin-right: auto;
+            margin-bottom: 40px;
+            margin-left: 3.5vw;
+
+            }
+            .eventsbig{
+                padding-top: 0px;
+                margin-top: 90px;
+                padding-bottom:20px;
+                padding-left:10px;
+                font-size: 4vw;
+            }
+        }
+        @media (max-width: 1200px){
+            /*#video{
+                left: 16%;
+            }*/
+            iframe{
+
+            }
+
+    .buttonevent{
+                margin-top: -30px;
+            }
+        }
+        @media(max-width: 1150px){
+            .split{
+                width: 70%;
+                margin: 0;
+            }
+            main{
+                height: 1230px;
+            }
+        .eventsbig{
+                padding-top: 0px;
+                margin-top: 40px;
+                padding-bottom:20px;
+                padding-left:10px;
+                font-size: 4vw;
+            }
+            .square{
+            margin: 100px;
+            margin-top: 0px;
+            margin-right: auto;
+            margin-bottom: 40px;
+            margin-left: 5vw;
+
+            }
+
+            .square1 h1{
+            font-family: 'JostLight'; 
+            font-size: 85px; 
+            color: white; 
+            text-align: center; 
+            /*margin-top: 10%;*/
+            }
+            .square1 p{
+            font-family: 'JostLight'; 
+            font-size: 35px; 
+            color: red;
+            text-align: center; 
+            letter-spacing: 10px;
+            }
+
+            .square2 h1{
+            font-family: 'JostLight'; 
+            font-size: 85px; 
+            color: white; 
+            text-align: center; 
+            /*margin-top: 10%;*/
+            }
+            .square2 p{
+            font-family: 'JostLight'; 
+            font-size: 35px; 
+            color: red;
+            text-align: center; 
+            letter-spacing: 10px;
+            }
+
+        }
+        @media (max-width: 1100px){
+            /*#video{
+                left: 14%;
+            }*/
+            iframe{
+
+            }
+        }
+        @media(max-width: 1000px){
+            .split{
+                width: 80%;
+                margin: 0;
+            }
+            main{
+                height: 1270px;
+            }
+            .content2{
+                height: 720px;
+            }
+            .eventsbig{
+                font-size: 5vw;
+                padding-bottom: 20px;
+            }
+            #container1{
+                padding-top: 0%;
+            }
+            /*#video{
+                left: 12%;
+            }*/
+            iframe{
+
+            }
+            .square{
+            margin: 100px;
+            margin-top: 0px;
+            margin-right: auto;
+            margin-bottom: 40px;
+            margin-left: 5vw;
+
+            }
+            .square1 h1{
+            font-family: 'JostLight'; 
+            font-size: 85px; 
+            color: white; 
+            text-align: center; 
+            /*margin-top: 10%;*/
+            }
+            .square1 p{
+            font-family: 'JostLight'; 
+            font-size: 35px; 
+            color: red;
+            text-align: center; 
+            letter-spacing: 10px;
+            }
+            .square2 h1{
+            font-family: 'JostLight'; 
+            font-size: 85px; 
+            color: white; 
+            text-align: center; 
+            /*margin-top: 10%;*/
+            }
+            .square2 p{
+            font-family: 'JostLight'; 
+            font-size: 35px; 
+            color: red;
+            text-align: center; 
+            letter-spacing: 10px;
+            }
+            .buttonevent{
+                margin-top: -60px;
+            }
+        }
+        @media(max-width: 950px){
+            main{
+                height: 1380px;
+            }
+            .noise{
+                font-size: 10vw;
+                margin-top: 20%;
+            }
+        }
+        @media(max-width: 900px){
+            main{
+                height: 1440px;
+            }
+            #video{
+                left: 15%;
+            }
+            iframe{
+                width:70vw;
+                height: 40vw;
+            }
+            .button2{
+                margin-left: 50px;
+            }
+
+        }
+        @media(max-width: 800px){
+            .split{
+                width: 95%;
+                margin: 0;
+            }
+
+            /*#video{
+                left: 10%;
+            }*/
+            /*iframe{
+                width:200%;
+                height: 360px;
+            }*/
+            main{
+                height: 1430px;
+            }
+            .eventsbig{
+                padding-bottom: 20px;
+                margin-top: 20px;
+                padding-top: 0px;
+            }
+            #container1{
+                padding-top: 10;
+            }
+            .button2{
+                margin-left: 45px;
+            }
+            .buttonevent{
+                margin-top: -60px;
+                height: 45px;
+                width: 120px;
+                font-size: 10px;
+            }
+            .column {
+        width: 100%;
+    }
+    .duotick{
+        margin-top: 4%;
+    }
+    .eventick{
+            width:80%;margin-top: 10%;transform: rotate(10deg);padding-bottom: 0px;
+        }
+        .gametick{
+            width:80%;margin-top: 10%;transform: rotate(-10deg);
+        }
+        .square{
+            margin: 100px;
+            margin-top: 0px;
+            margin-right: auto;
+            margin-bottom: 40px;
+            margin-left: 8vw;
+
+            }
+            .square1 h1{
+            font-family: 'JostLight'; 
+            font-size: 85px; 
+            color: white; 
+            text-align: center; 
+            /*margin-top: 10%;*/
+            }
+            .square1 p{
+            font-family: 'JostLight'; 
+            font-size: 35px; 
+            color: red;
+            text-align: center; 
+            letter-spacing: 10px;
+            }
+            .square2 h1{
+            font-family: 'JostLight'; 
+            font-size: 85px; 
+            color: white; 
+            text-align: center; 
+            /*margin-top: 10%;*/
+            }
+            .square2 p{
+            font-family: 'JostLight'; 
+            font-size: 35px; 
+            color: red;
+            text-align: center; 
+            letter-spacing: 10px;
+            }
+        }
+        @media (max-width: 700px){
+            /*#video{
+                left: 10%;
+            }*/
+            /*iframe{
+                width:175%;
+                height: 315px;
+            }*/
+            main{
+                height: 1480px;
+            }
+            .column {
+        width: 100%;
+    }
+            .column2{
+                width: 100%;
+            }
+            .social{
+                margin-left: 0px;
+            }
+            #idontwant{
+                margin-left: 15px;
+            }
+            #idontw{
+                margin-left: 15px;
+            }
+            ul{
+                padding-left: 10px;
+            }
+            .button3{
+                margin-left: 10px;
+            }
+            .content3{
+                padding: 50px;
+            }
+            #youretard{
+                padding-top: 100px;
+            }
+            #idontlikeyou{
+                font-size: 10vw;
+            }
+            .buttonins{
+            padding-left: 40px;
+        }
+        .square{
+            margin: 100px;
+            margin-top: 0px;
+            margin-right: auto;
+            margin-bottom: 40px;
+            margin-left: 6.5vw;
+
+            }
+            .square1 h1{
+            font-family: 'JostLight'; 
+            font-size: 85px; 
+            color: white; 
+            text-align: center; 
+            /*margin-top: 10%;*/
+            }
+            .square1 p{
+            font-family: 'JostLight'; 
+            font-size: 35px; 
+            color: red;
+            text-align: center; 
+            letter-spacing: 10px;
+            }
+            .square2 h1{
+            font-family: 'JostLight'; 
+            font-size: 85px; 
+            color: white; 
+            text-align: center; 
+            /*margin-top: 10%;*/
+            }
+            .square2 p{
+            font-family: 'JostLight'; 
+            font-size: 35px; 
+            color: red;
+            text-align: center; 
+            letter-spacing: 10px;
+            }
+        }
+        @media(max-width: 675px){
+            .split{
+                width: 100%;
+                margin: 0;
+            }
+
+            .square1{
+                margin: 0;
+                margin-right: 100px;
+                margin-bottom: 20px;
+            }
+            .square1 h1{
+            font-family: 'JostLight'; 
+            font-size: 85px; 
+            color: white; 
+            text-align: center; 
+            /*margin-top: 10%;*/
+            }
+            .square1 p{
+            font-family: 'JostLight'; 
+            font-size: 35px; 
+            color: red;
+            text-align: center; 
+            letter-spacing: 10px;
+            }
+            .square2{
+                margin: 0;
+            }
+            .square2 h1{
+            font-family: 'JostLight'; 
+            font-size: 85px; 
+            color: white; 
+            text-align: center; 
+            /*margin-top: 10%;*/
+            }
+            .square2 p{
+            font-family: 'JostLight'; 
+            font-size: 35px; 
+            color: red;
+            text-align: center; 
+            letter-spacing: 10px;
+            }
+            .square{
+            margin-left: 26vw;
+            }
+            .noise{
+                line-height: normal;
+
+            }
+            .content2{
+                height: 640px;
+            }
+
+            .eventsbig{
+                padding-bottom: 20px;
+                margin-top: 180px;
+                padding-top: 0px;
+            }
+            #container1{
+                margin-top: -70px;
+            }
+            main{
+                height: 1740px;
+            }
+            .trail{
+                font-size: 5vw;
+            }
+        }
+        @media(max-width: 600px){
+            main{
+                height: 1790px;
+            }
+
+
+            /*#video{
+                left: 10%;
+            }*/
+            /*iframe{
+                width:150%;
+                height: 270px;
+            }*/
+            .eventsbig{
+                padding-top: 0px;
+                margin-top: 162px;
+            }
+            .buttonevent{
+                height: 30px;
+                width: 80px;
+                font-size: 6px;
+                margin-left: 55px;
+                margin-top: -50px;
+            }
+        }
+        @media(max-width: 574px){
+            main{
+                height: 1830px;}
+                .square{
+            margin-left: 22vw;
+            }
+        }
+        @media (max-width:550px){
+            main{
+                height: 1860px;
+            }
+            .eventsbig{
+                padding-top: 0px;
+                margin-top: 165px;
+                padding-bottom:20px;
+                padding-left:4px;
+                font-size: 4vw;
+            }
+            }
+
+            @media (max-width: 530px){
+                main{
+                    height: 1890px;
+                }
+            }
+            @media (max-width: 500px){
+                main{
+                height: 1910px;
+            }
+            /*#video{
+                left: 10%;
+            }*/
+            /*iframe{
+                width:125%;
+                height: 225px;
+            }*/
+            .eventsbig{
+                padding-top: 0px;
+                margin-top: 20px;
+            }
+
+        }
+            @media (max-width: 500px)
+        {
+            main{
+                height: 1900px;
+            }
+            .eventsbig{
+                padding-top: 0px;
+                margin-top: 140px;
+                padding-bottom:10px;
+                padding-left:4px;
+                font-size: 4vw;
+            }
+            #video{
+                left: 6%;
+            }
+            iframe{
+                width: 90vw;
+                height: 52vw;
+            }        .square{
+                margin-left: 20vw;
+            }
+            .buttonevent{
+                margin-top: -30px;
+            }
+        }
+        @media(max-width: 470px){
+            main{
+                height: 2000px;
+            }
+    }
+
+        @media(max-width: 450px){
+            .square{
+                margin-left: 18vw;
+            }
+            .square1 h1{
+            font-family: 'JostLight'; 
+            font-size: 85px; 
+            color: white; 
+            text-align: center; 
+            /*margin-top: 10%;*/
+            }
+            .square1 p{
+            font-family: 'JostLight'; 
+            font-size: 35px; 
+            color: red;
+            text-align: center; 
+            letter-spacing: 10px;
+            }
+            .square2 h1{
+            font-family: 'JostLight'; 
+            font-size: 85px; 
+            color: white; 
+            text-align: center; 
+            /*margin-top: 10%;*/
+            }
+            .square2 p{
+            font-family: 'JostLight'; 
+            font-size: 35px; 
+            color: red;
+            text-align: center; 
+            letter-spacing: 10px;
+            }
+    }
+    @media(max-width: 420px){
+            main{
+                height: 2100px;
+            }
+            .eventsbig{
+                padding-top: 0px;
+                margin-top: 130px;
+                padding-bottom:20px;
+                padding-left:4px;
+                font-size: 4vw;
+            }
+    }
+            @media (max-width: 400px)
+        {
+            main{
+                height: 2200px;
+            }
+            .eventsbig{
+                padding-top: 0px;
+                margin-top: 10px;
+                padding-bottom:10px;
+                font-size: 4vw;
+            }
+            /*#video{
+                left: 0%;
+            }*/
+            /*iframe{
+                width: 100%;
+                height: 180px;
+            }*/
+            .square{
+                margin-left: 16%;
+            }
+            .square1 h1{
+            font-family: 'JostLight'; 
+            font-size: 85px; 
+            color: white; 
+            text-align: center; 
+            /*margin-top: 10%;*/
+            }
+            .square1 p{
+            font-family: 'JostLight'; 
+            font-size: 35px; 
+            color: red;
+            text-align: center; 
+            letter-spacing: 10px;
+            }
+            .square2 h1{
+            font-family: 'JostLight'; 
+            font-size: 85px; 
+            color: white; 
+            text-align: center; 
+            /*margin-top: 10%;*/
+            }
+            .square2 p{
+            font-family: 'JostLight'; 
+            font-size: 35px; 
+            color: red;
+            text-align: center; 
+            letter-spacing: 10px;
+            }
+            #sklogo{
+                width: 250px;
+            }
+            .content2{
+                height: 540px;
+            }
+            .eventsbig{
+                padding-top: 0px;
+                margin-top: 130px;
+                padding-bottom:20px;
+                padding-left:4px;
+                font-size: 4vw;
+            }
+            .gametick{
+            margin-left: 0%;
+        }
+        }
+        @media(max-width: 375px){
+            .square{
+                margin-left: 13%;
+            }
+            .square1 h1{
+            font-family: 'JostLight'; 
+            font-size: 85px; 
+            color: white; 
+            text-align: center; 
+            /*margin-top: 10%;*/
+            }
+            .square1 p{
+            font-family: 'JostLight'; 
+            font-size: 35px; 
+            color: red;
+            text-align: center; 
+            letter-spacing: 10px;
+            }
+
+            .square2 h1{
+            font-family: 'JostLight'; 
+            font-size: 85px; 
+            color: white; 
+            text-align: center; 
+            /*margin-top: 10%;*/
+            }
+            .square2 p{
+            font-family: 'JostLight'; 
+            font-size: 35px; 
+            color: red;
+            text-align: center; 
+            letter-spacing: 10px;
+            }
+
+            main{
+                height: 2300px;
+            }
+            .button2{
+                margin-left: 55px;
+            }
+            .buttonevent{
+                height: 20px;
+                width: 60px;
+                font-size: 4px;
+                margin-left: 55px;
+                margin-top: -30px;
+            }
+            .eventsbig{
+                padding-top: 0px;
+                margin-top: 130px;
+                padding-bottom:20px;
+                padding-left:4px;
+                font-size: 4vw;
+            }
+    }
+        @media(max-width: 360px){
+            .square{
+                margin-left: 13%;
+            }
+            .square1 h1{
+            font-family: 'JostLight'; 
+            font-size: 85px; 
+            color: white; 
+            text-align: center; 
+            /*margin-top: 10%;*/
+            }
+            .square1 p{
+            font-family: 'JostLight'; 
+            font-size: 35px; 
+            color: red;
+            text-align: center; 
+            letter-spacing: 10px;
+            }
+
+            .square2 h1{
+            font-family: 'JostLight'; 
+            font-size: 85px; 
+            color: white; 
+            text-align: center; 
+            /*margin-top: 10%;*/
+            }
+            .square2 p{
+            font-family: 'JostLight'; 
+            font-size: 35px; 
+            color: red;
+            text-align: center; 
+            letter-spacing: 10px;
+            }
+
+            main{
+                height: 2300px;
+            }
+            .button2{
+                margin-left: 55px;
+            }
+            .buttonevent{
+                height: 20px;
+                width: 60px;
+                font-size: 4px;
+                margin-left: 55px;
+                margin-top: -30px;
+            }
+    }
+    @media(max-width: 350px){
+            .square{
+                margin-left: 13%;
+            }
+            .square1 h1{
+            font-family: 'JostLight'; 
+            font-size: 85px; 
+            color: white; 
+            text-align: center; 
+            /*margin-top: 10%;*/
+            }
+            .square1 p{
+            font-family: 'JostLight'; 
+            font-size: 35px; 
+            color: red;
+            text-align: center; 
+            letter-spacing: 10px;
+            }
+            .square2 h1{
+            font-family: 'JostLight'; 
+            font-size: 85px; 
+            color: white; 
+            text-align: center; 
+            /*margin-top: 10%;*/
+            }
+            .square2 p{
+            font-family: 'JostLight'; 
+            font-size: 35px; 
+            color: red;
+            text-align: center; 
+            letter-spacing: 10px;
+            }
+            main{
+                height: 2400px;
+            }
+    }
+    @media(max-width: 340px){
+            .square{
+                margin-left: 13%;
+            }
+            .square1 h1{
+            font-family: 'JostLight'; 
+            font-size: 85px; 
+            color: white; 
+            text-align: center; 
+            /*margin-top: 10%;*/
+            }
+            .square1 p{
+            font-family: 'JostLight'; 
+            font-size: 35px; 
+            color: red;
+            text-align: center; 
+            letter-spacing: 10px;
+            }
+
+            .square2 h1{
+            font-family: 'JostLight'; 
+            font-size: 85px; 
+            color: white; 
+            text-align: center; 
+            /*margin-top: 10%;*/
+            }
+            .square2 p{
+            font-family: 'JostLight'; 
+            font-size: 35px; 
+            color: red;
+            text-align: center; 
+            letter-spacing: 10px;
+            }
+            main{
+                height: 2500px;
+            }
+    }
+    @media(max-width: 330px){
+            .square{
+                margin-left: 10%;
+            }
+            .square1 h1{
+            font-family: 'JostLight'; 
+            font-size: 85px; 
+            color: white; 
+            text-align: center; 
+            /*margin-top: 10%;*/
+            }
+            .square1 p{
+            font-family: 'JostLight'; 
+            font-size: 35px; 
+            color: red;
+            text-align: center; 
+            letter-spacing: 10px;
+            }
+            .square2 h1{
+            font-family: 'JostLight'; 
+            font-size: 85px; 
+            color: white; 
+            text-align: center; 
+            /*margin-top: 10%;*/
+            }
+            .square2 p{
+            font-family: 'JostLight'; 
+            font-size: 35px; 
+            color: red;
+            text-align: center; 
+            letter-spacing: 10px;
+            }
+            .eventsbig{
+                padding-top: 0px;
+                margin-top: 120px;
+                padding-bottom:20px;
+                padding-left:4px;
+                font-size: 3vw;
+            }
+    }@media(max-width: 310px){
+            main{
+                height: 2600px;
+            }
+    }
+    @media(max-width: 300px){
+            .square{
+                margin-left: 8%;
+            }
+            .square1 h1{
+            font-family: 'JostLight'; 
+            font-size: 85px; 
+            color: white; 
+            text-align: center; 
+            /*margin-top: 10%;*/
+            }
+            .square1 p{
+            font-family: 'JostLight'; 
+            font-size: 35px; 
+            color: red;
+            text-align: center; 
+            letter-spacing: 10px;
+            }
+            .square2 h1{
+            font-family: 'JostLight'; 
+            font-size: 85px; 
+            color: white; 
+            text-align: center; 
+            /*margin-top: 10%;*/
+            }
+            .square2 p{
+            font-family: 'JostLight'; 
+            font-size: 35px; 
+            color: red;
+            text-align: center; 
+            letter-spacing: 10px;
+            }
+            main{
+                height: 2700px;
+            }
+    }
+    @media(max-width: 290px){
+            .square{
+                margin-left: 8%;
+            }
+            .square1 h1{
+            font-family: 'JostLight'; 
+            font-size: 85px; 
+            color: white; 
+            text-align: center; 
+            /*margin-top: 10%;*/
+            }
+            .square1 p{
+            font-family: 'JostLight'; 
+            font-size: 35px; 
+            color: red;
+            text-align: center; 
+            letter-spacing: 10px;
+            }
+            .square2 h1{
+            font-family: 'JostLight'; 
+            font-size: 85px; 
+            color: white; 
+            text-align: center; 
+            /*margin-top: 10%;*/
+            }
+            .square2 p{
+            font-family: 'JostLight'; 
+            font-size: 35px; 
+            color: red;
+            text-align: center; 
+            letter-spacing: 10px;
+            }
+            main{
+                height: 2800px;
+            }
+    }
+    @media(max-width: 280px){
+            .square{
+                margin-left:0%;
+            }
+            .square1 h1{
+            font-family: 'JostLight'; 
+            font-size: 85px; 
+            color: white; 
+            text-align: center; 
+            /*margin-top: 10%;*/
+            }
+            .square1 p{
+            font-family: 'JostLight'; 
+            font-size: 35px; 
+            color: red;
+            text-align: center; 
+            letter-spacing: 10px;
+            }
+            .square2 h1{
+            font-family: 'JostLight'; 
+            font-size: 85px; 
+            color: white; 
+            text-align: center; 
+            /*margin-top: 10%;*/
+            }
+            .square2 p{
+            font-family: 'JostLight'; 
+            font-size: 35px; 
+            color: red;
+            text-align: center; 
+            letter-spacing: 10px;
+            }
+            main{
+                height: 2900px;
+            }
+            .eventsbig{
+                padding-top: 0px;
+                margin-top: 100px;
+                padding-bottom:20px;
+                padding-left:8px;
+                font-size: 4vw;
+                letter-spacing:5px ;
+            }
+    }
+
+
+    .insta-img{
+    width: 40px;
+    height: 40px;
+    float: right;
+    margin: 5px;
+
+
+    }
+    .fb-img{
+    width: 40px;
+    height: 40px;
+    float: right;
+    margin: 5px;
+    }
+    .t-logo-1{
+    float: left;
+    margin: 5px;
+    height: 60px;
+    width:auto;
+    }
+    
+    .insta-logo{
+    width: 50px;
+    height: 50px;
+    /* text-align: right;
+    position: relative; */
+    text-align: center;
+
+    }
+    backkk{
+    background-image: url('web-back-test1.png');
+    }
+    .hover-test{
+    background-color: black;
+    transition: background-color .5s;
+    }
+    .hover-test:hover{
+    background-color: red;
+    }
+    .last{
+    color: red;
+    font-size: 50px;
+
+    font-family: 'JostLight'
+    }
+    .last:hover{
+    color: red;
+    }
+    @media(max-width: 1200px) {
+        .someimg {
+            display: none;
+            size: 200%;
+        }
+
+    .navbar-toggle {
+        margin-right: none;
+    }
+    }
+
+    </style>
+    <style>
+        .sub-land-text {
+            color: white;
+        }
+        .yohanQt {
+            display: none;
+        }
+        @media (max-width:768px) {
+            .yohanQt{
+                display: block;
+            }
+        }
+        .text1 p, .text1 h7{
+                font-weight: 550;
+                font-size: 18px;
+                color: white;
+                
+            }
+            @font-face {
+                font-family: 'JostBold';
+                src: url(fonts/Jost-Bold.ttf);
+            }
+            @font-face {
+                font-family: 'JostMed';
+                src: url(fonts/Jost-Medium.ttf);
+            }
+            @font-face {
+                font-family: 'JostLight';
+                src: url(fonts/Jost-Light.ttf);
+            }
+    </style>
+    <style>
+        .glitch_wrap
+        {
+            position: relative;
+            width: 100%;
+            height: 100vh;
+            overflow: hidden;
+        }        
+        .glitch {
+            position: absolute;
+            left: 0;
+            top: 0;
+            right: 0;
+            bottom: 0;
+            background:urL("logo.webp") no-repeat center center;
+            background-size: contain;
+            transform : scale(0.85);
+            margin-right: -200px;
+            margin-left: -189px;
+            margin-top: -138px;
+        }
+        @media (max-width:750px) {
+            .glitch {
+                transform : scale(0.75);                
+            }
+        }
+        .glitch:before{
+            content : "";
+            position: absolute;
+            left: 0;
+            top: 0;
+            right: 0;
+            bottom: 0;
+            background: inherit;
+            transform : translateX(10px) ;
+            animation-duration: 2s;
+            animation-timing-function: linear;
+            animation-iteration-count: infinite;
+            animation-fill-mode: forwards;
+            background-blend-mode: difference;
+        }
+        .glitch:before{
+            animation-name : glitchAnim1;
+        }
+        .glitch:after{
+            animation-name : glitchAnim2;
+        }
+        @keyframes glitchAnim1{
+            0%, 50.2%, 100%{
+                clip-path: polygon(0 0, 0 0, 0 0, 0 0);
+            }
+            8%{
+                clip-path: polygon(0 0, 100% 0, 100% 10%, 0 10%);
+            }
+            10%{
+                clip-path: polygon(0 0, 100% 0, 100% 0, 0 0);
+            }
+            18%{
+                clip-path: polygon(0 20%, 100% 20%, 100% 30%, 0 30%);
+            }
+            20%{
+                clip-path: polygon(0 20%, 100% 20%, 100% 20%, 0 20%);
+            }
+            28%{
+                clip-path: polygon(0 40%, 100% 40%, 100% 50%, 0 50%);
+            }
+            30%{
+                clip-path: polygon(0 40%, 100% 40%, 100% 40%, 0 40%);
+            }
+            38%{
+                clip-path: polygon(0 60%, 100% 60%, 100% 70%, 0 70%);
+            }
+            40%{
+                clip-path: polygon(0 60%, 100% 60%, 100% 60%, 0 60%);
+            }
+            48%{
+                clip-path: polygon(0 80%, 100% 80%, 100% 90%, 0 90%);
+            }
+            50%{
+                clip-path: polygon(0 80%, 100% 80%, 100% 80%, 0 80%);
+            }
+        }
+        @keyframes glitchAnim2{
+            0%, 25.1%, 100%{
+                clip-path: polygon(0 0, 0 0, 0 0, 0 0);
+            }
+            
+            4%{
+                clip-path: polygon(0 80%, 100% 80%, 100% 90%, 0 90%);
+                background-color: rgba(0, 0, 255, 0.2);
+            }
+            5%{
+                clip-path: polygon(0 80%, 100% 80%, 100% 80%, 0 80%);
+                background-color: transparent;
+            }
+            9%{
+                clip-path: polygon(0 60%, 100% 60%, 100% 70%, 0 70%);
+            }
+            10%{
+                clip-path: polygon(0 60%, 100% 60%, 100% 60%, 0 60%);
+            }
+            14%{
+                clip-path: polygon(0 40%, 100% 40%, 100% 50%, 0 50%);
+            }
+            15%{
+                clip-path: polygon(0 40%, 100% 40%, 100% 40%, 0 40%);
+            }
+            19%{
+                clip-path: polygon(0 20%, 100% 20%, 100% 30%, 0 30%);
+            }
+            20%{
+                clip-path: polygon(0 20%, 100% 20%, 100% 20%, 0 20%);
+            }
+            24%{
+                clip-path: polygon(0 0, 100% 0, 100% 10%, 0 10%);
+            }
+            25%{
+                clip-path: polygon(0 0, 100% 0, 100% 0, 0 0);
+            }
+        }
+
+        .animate-charcter
+        {
+        text-transform: uppercase;
+        background-image: linear-gradient(
+            -225deg,
+            #ffffff 0%,
+            #00ffff 29%,
+            #2580aa 67%,
+            #000000 100%
+        );
+        background-size: auto auto;
+        background-clip: border-box;
+        background-size: 200% auto;
+        color: #fff;
+        background-clip: text;
+        text-fill-color: transparent;
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        animation: textclip 4s linear infinite;
+        display: inline-block;
+            font-size: 190px;
+        }
+
+        @keyframes textclip {
+        to {
+            background-position: 200% center;
+        }
+        }
+
+        #count {
+            font-size: 50px;
+        }
+
+        @media(max-width: 700px) {
+            #count {
+                font-size: 40px;
+            }
+        }
+
+    </style>
+     <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/2.1.3/jquery.min.js"></script>
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Wallpoet&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XZNK63ZGS2"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+    
+      gtag('config', 'G-XZNK63ZGS2');
+    </script>
+        <link rel="stylesheet" href="./styles.css">
+
+        <!-- FONT AWESOME -->
+        <!-- <script src="https://kit.fontawesome.com/c6963bd9e9.js" crossorigin="anonymous"></script> -->
+<!--     
+        <link href="https://fonts.cdnfonts.com/css/monument-extended" rel="stylesheet">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin> -->
+        <link
+            href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:ital,wght@0,400;0,500;0,600;0,700;0,800;1,600;1,700;1,800&display=swap"
+            rel="stylesheet">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100&display=swap" rel="stylesheet">
+    
+        <link rel="stylesheet" href="./media.css">
+    
+        <!-- <link href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css" rel="stylesheet" /> -->
+</head>
+
+
+
+<body class="opa">
+
+
+    <div id="background"></div>
+
+    <div id="idk" style="z-index: 8;">
+
+        <!-- PROGRESS BAR -->
+        <div class="progress">
+            <span class="bar"></span>
+        </div>
+    
+    
+    
+                <div id="navbar" style="opacity: 1; background-color: rgba(0, 0, 0, 0);">
+                    <center>
+            
+                        <button id= "shevinnlovesboobs3000" type="button" data-toggle="collapse" class="navbar-toggle" data-target="#bruh" style="float: none;">
+                            <a style="margin-top: 0px; margin-right: 0px;padding: 0;" href="#default" id="logo">
+                                <span style="font-size: 40px;color: white;">&#9778;</span></a>
+                        </button>
+                    </center>
+                <div class="fade-in">
+                    <div style="position: relative;" class="">
+                <a  id="logo" href="index.html"><img class="someimg" src="logot.png" style="height: 213px; margin-top: -43px;"></a>
+                </div>
+                        <div id="bruh" class="collapse navbar-collapse" style="text-align: center; font-family: 'JostBold';">
+                        <ul  id = "coachcenai" class="nav navbar-nav navbar-center" style = "font-family: 'JostBold';">
+                
+                            <li style="font-family: 'JostBold';">
+                            <li><a href="format.html">EVENTS</a></li>
+                            <li><a href="about.html">ABOUT</a></li>
+                            <li><a href="regis.html">REGISTER</a></li>
+                            <li><a href="rules.html">RULES</a></li>
+                            <li><a href="Brochure.pdf">BROCHURE</a></li>
+                            <li><a href="team.html">TEAM</a></li> 
+                            <li><a href="contact.html">CONTACT US</a></li>
+                
+                        </ul>
+                        </div>
+                        </div>
+                
+                    </div>
+                
+                    <div class="fade-in">
+                        <header class="zoom" style="background-color: transparent;height: 800px;">
+                            <img src="logo.webp" id="DadddyyyKaran" style="width: 675px; height: auto;margin-bottom: 30px; margin-top: -100px; margin-left: 10px;">
+                            <center>
+                                <a href="regis.html">
+                <button class="buttonmain" style="margin-top:  450px; font-family: 'JostMed';">
+                 REGISTER NOW!</button>
+                 </a>
+                            </center>
+                        </header>
+
+                        
+                        
+                    
+                        <main role="main" style="background-color: rgba(0, 0, 0, 0.897); height: auto; padding-bottom: 70px;">
+                    <center><div class="content1 row" style="clear: both;">
+                        <h1 style="color: rgb(26, 153, 216); text-align: center;padding: 0; font-size: 30px;letter-spacing: 1.7px; font-family: 'JostBold';">PRESENTED TO YOU BY<br><br><img id="sklogo" src="sjbhs.png" style="padding-top: 0px;margin-top: 0px;"></h1>
+                        <p style="font-size: 17px;"><br></p><div class="column" style="margin-bottom: 0;"><h1 style="font-family: 'JostBold'; font-size: 40px; color: rgb(26, 153, 216); text-align: center;">ABOUT</h1>
+                        <p id="Karan_QT" class="abt_txt" style="font-family: 'JostMed'; font-size: 20px; color: white;padding-right: 20px; padding-left: 20px;">
+                            St Joseph's Boys' High School is ranked no. 1 in Karnataka and no. 3 in India, holding a distinguished place among the oldest and most prestigious educational institutions in the country.
+
+                            Our alumni are spread across the world in every conceivable field, from sports to public service. 
+
+                            Following a robust curriculum guided by Jesuit philosophy, we strive towards the holistic development of every student.<br>
+
+                            "Faith and Toil"- The school motto inspires every Josephite to reach new heights in curricular as well as co-curricular activities and to give themselves liberally in the service of others.
+ 
+                            <br><br>
+                            
+                            As explained in Norse mythology, Bifrost is the gleaming rainbow bridge that connects Midgard and Asgard, tethering the earth to the heavens, the land to the sky. 
+                            Similarly, our fest is symbolic of the transient nature of the rainbow bridge, a medium to connect the various avenues of commerce.
+
+                            <br><br>
+                            Whether you are an aspiring entrepreneur, a seasoned student, or simply someone with a keen interest in commerce, Bifrost promises an enriching experience that will leave a lasting impact. Join us in this journey where knowledge and opportunity converge, and let your potential shine through.
+                            <br><br>
+                        </p>
+                
+                
+                </p>
+                <p style="font-family: 'JostLight'; font-size: 17px; color: #1a99d8; padding-left: 100 px;text-align: center;text-justify: inter-word; font-weight: bold; padding-right: 50px; padding-left: 30px;margin-bottom: 0;"><i>"Commerce is a game of skill, which every man can not play, which few men can play well." <br> -Ralph Waldo Emerson</i><br>  </p></div>
+                <br>
+                
+                
+                <div class="column" style="justify-content: center;">
+                    <h1 style="font-family: 'JostBold'; font-size: 40px; color: rgb(26, 153, 216); text-align: center;padding-top: 0;margin-top: 75px;margin-bottom: 10px;">23 & 24 AUGUST</h1>
+                <div style="position:relative; justify-items: center; margin-left: 23%;"><br><br><br><div class="split" style="justify-content: center;"><div class="square float-child square1" style="font-family: 'JostBold';"><h1 style="font-family: 'JostBold'; font-size: 120px; color: white; text-align: center; margin-top: 21px;"><b>2</b></h1><p style="font-family: 'JostBold'; font-size: 40px; color: rgb(0, 102, 255);text-align: center; letter-spacing: 10px;"><b>Days</b></p></div>     <div class="square float-child square2"><h1 style="font-family: 'JostBold'; font-size: 120px; color: white; text-align: center; margin-top: 21px;"><b>9</b></h1><p style="font-family: 'JostBold'; font-size: 40px; color: rgb(0, 102, 255);text-align: center; letter-spacing: 6px;padding: 0;"><b>Events</b></p></div></div></div>
+                        </div>
+                        </div>
+                </main>
+        
+                    </section>
+
+
+                <!-- <div class="" style="width: 100%;">
+                    <p style="font-size: 17px;"><br></p><div class="column" style="margin-bottom: 0; width: 100%;"><h1 style="font-family: 'JostLight'; font-size: 40px; color: red; text-align: center;">About</h1>
+                        <p id="Karan_QT" class="abt_txt" style="font-family: 'JostLight'; font-size: 20px; color: white;padding-right: 20px; padding-left: 20px; width: 100%;">
+                            The world, driven by science and technology, is changing at a rapid pace. But who are we? Pioneers of this change, or mere followers of this inevitability? <br>
+                            
+                            St. Joseph’s Boys’ High School is elated to announce the seventh edition of its trailblazing and treasured Science and Technology fest, Transcendence 2023. Commended for its quintessential place in both academics and extracurricular activities for 165 renowned years, this institution encompasses versatility and surges ahead in every possible direction, be it conceptual or competitive. In the finest fest of Bengaluru, Transcendence, we manifest this versatility better than ever before!<br><br>
+                            Participants are guaranteed to have an exuberant experience through all the enthralling events that test the brain and promise a lively, ecstatic time. This fest has no bounds; it spans from the enigmas of chemistry and physics to the beauties of biology, from the human psyche to the spirited world of gaming, and beyond.<br><br>
+                        </p>
+
+                </div>   -->
+
+        
+                <section class="events">
+                    <h3 style="text-align: center; color: white; font-size: 50px; padding-bottom: 5%; font-family: 'JostBold';">EVENTS</h3>
+            
+                        <div class="cardies">
+                            <article class="card Code-Blooded">
+                                <div class="card__body" style="margin: auto;">
+                                    <h3 class="card__title" style="text-align: center;">Venatus</h3>
+                                    <p>
+                                        Finance Event
+                                    </p>
+                                    <a href="venatus.html">
+                                            <button class="aadit_qt" style="color: #ffffff; font-weight: 600; ">Take me there! <i class="ri-arrow-right-line"></i></button>
+                                    </a>
+                                </div>
+                            </article>
+            
+                            <article class="card twotwooneB">
+                                <div class="card__body ">
+                                    <h2 class="card__title ">Turbolenza</h2>
+            
+                                    <p>
+                                        Flagship Event
+                                    </p>
+                                    <a href="turbolenza.html">
+                                            <button class="aadit_qt" style="color: #ffffff; font-weight: 600;">Take me there! <i class="ri-arrow-right-line"></i></button>
+                                    </a>
+                                </div>
+            
+                            </article>
+            
+                            <article class="card Acta_Diurna">
+                                <div class="card__body">
+                                    <h2 class="card__title ">Exordium</h2>
+                                    <p>
+                                        HR & PR Event
+                                    </p>
+                                    <a href="exordium.html">
+                                            <button class="aadit_qt" style="color: #ffffff; font-weight: 600;">Take me there! <i class="ri-arrow-right-line"></i></button>
+                                    </a>
+                                </div>
+                            </article>
+            
+            
+                            <article class="card Cosmicon">
+                                 <div class="card__body">
+                                    <h2 class="card__title ">Opsonatus</h2>
+                                    <p>
+                                        Marketing Event
+                                    </p>
+                                    <a href="opsonatus.html">
+                                            <button class="aadit_qt" style="color: #ffffff; font-weight: 600;">Take me there! <i class="ri-arrow-right-line"></i></button>
+                                    </a>
+                                </div>
+                            </article>
+            
+                            <article class="card  Cyansure" style="padding-left:-10% ;">
+                                <div class="card__body" style="margin-left:10% ;">
+                                    <h2 class="card__title">Best Manager</h2>
+                                    <p>
+                                        Management Event
+                                    </p>
+                                    <a href="bestmanager.html">
+                                            <button class="aadit_qt" style="color: #ffffff; font-weight: 600;">Take me there! <i class="ri-arrow-right-line"></i></button>
+                                    </a>
+                                </div>
+                            </article>
+            
+                            
+            
+                            <article class="card Emporia">
+                                <div class="card__body">
+                                    <h2 class="card__title ">Olethros</h2>
+                                    <p>
+                                        Economics Event
+                                    </p>
+                                    <a href="olethros.html">
+                                            <button class="aadit_qt" style="color: #ffffff; font-weight: 600;">Take me there! <i class="ri-arrow-right-line"></i></button>
+                                    </a>
+                                </div>
+                            </article>
+
+                            <article class="card Erevna">
+                                <div class="card__body">
+                                    <h2 class="card__title ">Icarus</h2>
+                                    <p>
+                                        Cancel Simulator Event
+                                    </p>
+                                    <a href="icarus.html">
+                                            <button class="aadit_qt" style="color: #ffffff; font-weight: 600;">Take me there! <i class="ri-arrow-right-line"></i></button>
+                                    </a>
+                                </div>
+                            </article>
+            
+                            <article class="card Viventem">
+                                <div class="card__body">
+                                    <h2 class="card__title">Phoenix</h2>
+                                    <p>
+                                        Product Launch (Junior Event)
+                                    </p>
+                                    <a href="phoenix.html">
+                                            <button class="aadit_qt" style="color: #ffffff; font-weight: 600;">Take me there! <i class="ri-arrow-right-line"></i></button>
+                                    </a>
+                                </div>
+                            </article>
+            
+                            
+            
+                            <article class="card Gaming">
+                                <div class="card__body">
+                                    <h2 class="card__title">Dreadrush</h2>
+                                    <p>
+                                        Crisis Management Event (Junior Event)
+                                    </p>
+                                    <a href="dreadrush.html">
+                                            <button class="aadit_qt" style="color: #ffffff; font-weight: 600;">Take me there! <i class="ri-arrow-right-line"></i></button>
+                                    </a>
+                                </div>
+                            </article>
+            
+            
+                        </div>
+            
+                    </div>
+            
+                </section>
+            </div>
+            <script>
+                $(window).scroll(function() {
+                    var scroll = $(window).scrollTop();
+                    $(".zoom img").css({
+                        transform: 'translate3d(-50%, -'+(scroll/100)+'%, 0) scale('+(100 + scroll/10)/100+')',
+                        opacity: '+'+(100/scroll)
+                
+                        // "-webkit-filter": "blur(" + (scroll/200) + "px)",
+                        // filter: "blur(" + (scroll/200) + "px)"
+                
+                    });
+                });
+            </script>
+            <script>
+            $('#btn').click(function() {
+            $('#video, #overlay').fadeIn('slow');
+            $('#video').html('<iframe src="https://www.youtube.com/embed/UbSi6H-aA5c" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>');
+        });
+        
+        $(document).mouseup(function (e)
+        {
+            if (!$('#video').is(e.target))
+            {
+                $('#video, #overlay').fadeOut('slow');
+                $('#video').html('');
+            }
+        });
+            </script>
+        
+        <!-- remove all "/* remove */" in stylesheet.css to get sponsers in footer-->
+        <div style="background-color: #000;">
+        <div id="footer" class="row" style="height: auto; padding-top: 50px;">
+             <center>
+                
+                    <div class= id="foot_links" style="padding-top: 35px; text-align: center;">
+                        <center><h1 class="social" style="font-family: 'JostMed'; font-size: 30px; color: rgb(26, 153, 216); text-align: center; margin-left: 25px;">Quick Links</h1>
+            
+                    <ul style="font-family: 'JostLight'; font-size: 20px; color: white;list-style-type: none; margin-left: 30px;" ><br>
+                        <a href="format.html"><li style="color: white;">Events</li></a>
+                        <a href="about.html"><li style="color: white;">About</li></a>
+                        <a href="regis.html"><li style="color: white;">Register</li></a>
+                        <a href="rules.html"><li style="color: white;">Rules</li></a>
+                        <a href="Brochure.pdf"><li style="color: white;">Brochure</li></a>
+                        <a href="contact.html"><li style="color: white;">Contact Us</li></a>
+                    </ul></center>
+                        <br>
+                        <h1 class="social" style="font-family: 'JostMed'; font-size: 30px; color: rgb(26, 153, 216); text-align: center;">We're Social!</h1>
+                       <a href = "https://www.instagram.com/bifrost.sjbhs/" target="_blank"><i class="fa fa-instagram" aria-hidden="true" style="margin: none; padding: none; color: #fff; font-size:5em; padding-right: 1px;"></i></a>
+                      <!--  <a href = "https://www.instagram.com/transcendence.sjbhs/"><button class="button button1" style="width: 50px;height: 50px;border-color: black;color:black;"><i class="fa fa-instagram" aria-hidden="true" style="margin: none; padding: none;margin-left:-20px ; color: red; font-size:5em"></i></button></a> -->
+                      <!-- <a href = "https://www.facebook.com/transcendence.sjbhs"><button class="button button3" style="width: 50px;height: 50px;border-color: black;"><img src="new_logos/fb.png" style="width: 30px;height: auto; margin: none;padding: 0;padding-right: 5px;padding-bottom: 5px;"></button></a> -->
+            
+                        </div>
+                    <div class="column3" id="idontwant" style="margin-right: none;padding-top: 20px; display: inline-block;">
+            
+            
+                        <h1 style="font-family: 'JostMed'; font-size: 30px; color: red; text-align: center;"></h1>
+                        <center><img></center>
+            
+                        <center><img></center>
+            
+                        <center><img></center>
+                    </div>
+            </center>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <!-- <p style="font-family: 'JostMed'; font-size: 15px; font-weight: 600; color: grey; text-align: center; margin-bottom:30px ;"> <span>&#169;</span>  2022 St Joseph's Boys' High School. All Rights Reserved</p> -->
+            <p style="font-family: 'JostMed'; font-size: 15px; font-weight: 600; color: #a4a4a4; text-align: center; margin-left: 30px;">Website designed and developed by<br>Aayan Bothra &emsp; | &emsp; Chris D'Souza</p>
+        </div>
+        </div>
+
+
+
+    </body>
+</html>
